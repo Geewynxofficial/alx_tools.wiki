@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="">
+    <meta name="google" content="notranslate">
+
+      <script>
+    window.dataLayer = window.dataLayer || [];
+    dataLayer.push({"userId":442219,"visitorType":"student","batch":{"id":123,"fullNameWithC":"ALX-IntroSWE-0623","schoolLocation":{"id":9,"name":"ALX Intro to SWE"}},"curriculum":{"id":28,"name":"Introduction to SWE"}});
+
+    window.gtm_user_custom_event = function (name, options) {
+      if (typeof name === 'undefined') {
+        return;
+      }
+
+      window.dataLayer.push({
+        customEventOptions: typeof options !== 'undefined' ? options : {},
+        event: name,
+      });
+    }
+  </script>
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-N4C8MF2');</script>
+  <!-- End Google Tag Manager -->
+
+
+    <title>Project: Git | ALX Intro to SWE Intranet</title>
+
+      <link rel="stylesheet" href="https://use.typekit.net/xgz4ilr.css">
+      <link rel="stylesheet" media="all" href="/assets/application_alx-4db9efd2b77a793c761c82bae8934178e845b3a2a82498575d069e13b7163515.css" />
+      <script src="https://www.gstatic.com/charts/loader.js"></script>
+      <script src="/assets/application-54114f22a70e5f69761998e8ac495fbe3bc128fecc9e13aa1cea5d1b8aa37b6d.js"></script>
+      <link rel="shortcut icon" type="image/x-icon" href="/favicon_alx.ico" />
+      <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="_RX8TKFGnySkaAeJ_2DYRpdemtBtgoY1fUEwCl9wY56Xn5tRnQPlcPJsbx_KksdY1IP4_IPT5Lq1Ml8YYEMbMg" />
+
+      <link rel="apple-touch-icon" href="/apple-touch-icon_alx.png">
+
+      <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+      <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+      <![endif]-->
+
+      <!-- Store user timezone -->
+      <script>
+        Cookies.set('timezone', (new Date()).getTimezoneOffset() / -60.0);
+      </script>
+
+      <!-- intro.js for interactive onboarding -->
+        <script src="https://unpkg.com/intro.js/minified/intro.min.js"></script>
+        <link rel="stylesheet" media="screen" href="https://unpkg.com/intro.js/minified/introjs.min.css" />
+
+      <!-- React -->
+      <script src="/packs/js/application-0caf26be8b5e91287099.js"></script>
+      <link rel="stylesheet" media="screen" href="/packs/css/application-87456da7.css" />
+  </head>
+
+  <body class="signed_in env_production notranslate"
+        translate="no"
+        class="notranslate"
+        data-theme-suffix="_alx">
+      <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N4C8MF2"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+
+      <input type="hidden" id="hbtn-slack-url" value="">
+      <nav class="navbar navbar-default navbar-fixed-top topbar visible-xs">
+  <div class="navbar-header">
+    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-mobile" aria-expanded="false">
+      <span class="sr-only">Toggle navigation</span>
+      <span class="icon-bar"></span>
+      <span class="icon-bar"></span>
+      <span class="icon-bar"></span>
+    </button>
+
+    <a class="navbar-brand" href="/">
+      <div class="logo"></div>
+</a>  </div>
+
+  <div class="collapse navbar-collapse navigation" id="navbar-mobile">
+    <ul class="nav navbar-nav">
+      
+
+
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-current-projects-item" title="Projects"><a href="/projects/current"><div class="icon "><i aria-hidden="true" class="fa fa-code-fork "></i></div><div class="visible-xs">Projects</div></a></li>
+    <li data-container="body" data-placement="right" data-toggle="tooltip" title="QA Reviews I can make"><a href="/corrections/to_review"><div class="icon "><i aria-hidden="true" class="fa fa-check "></i></div><div class="visible-xs">QA Reviews I can make</div></a></li>
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" title="Evaluation quizzes"><a href="/dashboards/my_current_evaluation_quizzes"><div class="icon "><i aria-hidden="true" class="fa fa-question "></i></div><div class="visible-xs">Evaluation quizzes</div></a></li>
+
+    <hr title="My resources">
+
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-concepts-item" title="Concepts"><a href="/concepts"><div class="icon "><i aria-hidden="true" class="fa fa-file-text "></i></div><div class="visible-xs">Concepts</div></a></li>
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-dashboards-video-rooms" title="Conference rooms"><a href="/dashboards/video_rooms"><div class="icon "><i aria-hidden="true" class="fa fa-comments "></i></div><div class="visible-xs">Conference rooms</div></a></li>
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-dashboards-my-containers" title="Sandboxes"><a href="/user_containers/current"><div class="icon "><i aria-hidden="true" class="fa fa-terminal "></i></div><div class="visible-xs">Sandboxes</div></a></li>
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" title="Video on demand"><a href="/dashboards/videos"><div class="icon "><i aria-hidden="true" class="fa fa-film "></i></div><div class="visible-xs">Video on demand</div></a></li>
+
+
+
+<hr class="visible-xs">
+
+<li>
+
+  <div
+    data-container="body"
+    data-placement="right"
+    data-toggle="tooltip"
+    title="My Profile">
+    <a href="/users/my_profile">
+        <div class="image ">
+          <div class="inner" style="background-image: url('https://s3.amazonaws.com/alx-intranet.hbtn.io/users/photos/000/442/219/thumb/IMG_1719.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230629%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20230629T235852Z&amp;X-Amz-Expires=600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=f0c33d015a7e18110c7bdfd762efeb3a76b02892b792b652975fe868b4d11dc7')"></div>
+        </div>
+
+      <div class="visible-xs">My Profile</div>
+</a>  </div>
+</li>
+
+
+    </ul>
+  </div>
+</nav>
+
+      <div class="hidden-xs navigation sidebar">
+  <a class="logo-container" href="/">
+    <div class="logo"></div>
+</a>
+  <ul>
+    
+
+
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-current-projects-item" title="Projects"><a href="/projects/current"><div class="icon "><i aria-hidden="true" class="fa fa-code-fork "></i></div><div class="visible-xs">Projects</div></a></li>
+    <li data-container="body" data-placement="right" data-toggle="tooltip" title="QA Reviews I can make"><a href="/corrections/to_review"><div class="icon "><i aria-hidden="true" class="fa fa-check "></i></div><div class="visible-xs">QA Reviews I can make</div></a></li>
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" title="Evaluation quizzes"><a href="/dashboards/my_current_evaluation_quizzes"><div class="icon "><i aria-hidden="true" class="fa fa-question "></i></div><div class="visible-xs">Evaluation quizzes</div></a></li>
+
+    <hr title="My resources">
+
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-concepts-item" title="Concepts"><a href="/concepts"><div class="icon "><i aria-hidden="true" class="fa fa-file-text "></i></div><div class="visible-xs">Concepts</div></a></li>
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-dashboards-video-rooms" title="Conference rooms"><a href="/dashboards/video_rooms"><div class="icon "><i aria-hidden="true" class="fa fa-comments "></i></div><div class="visible-xs">Conference rooms</div></a></li>
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" id="sidebar-dashboards-my-containers" title="Sandboxes"><a href="/user_containers/current"><div class="icon "><i aria-hidden="true" class="fa fa-terminal "></i></div><div class="visible-xs">Sandboxes</div></a></li>
+    
+    <li data-container="body" data-placement="right" data-toggle="tooltip" title="Video on demand"><a href="/dashboards/videos"><div class="icon "><i aria-hidden="true" class="fa fa-film "></i></div><div class="visible-xs">Video on demand</div></a></li>
+
+
+
+<hr class="visible-xs">
+
+<li>
+
+  <div
+    data-container="body"
+    data-placement="right"
+    data-toggle="tooltip"
+    title="My Profile">
+    <a href="/users/my_profile">
+        <div class="image ">
+          <div class="inner" style="background-image: url('https://s3.amazonaws.com/alx-intranet.hbtn.io/users/photos/000/442/219/thumb/IMG_1719.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230629%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20230629T235852Z&amp;X-Amz-Expires=600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=f0c33d015a7e18110c7bdfd762efeb3a76b02892b792b652975fe868b4d11dc7')"></div>
+        </div>
+
+      <div class="visible-xs">My Profile</div>
+</a>  </div>
+</li>
+
+
+  </ul>
+</div>
+
+
+    <main>
+        <div id="layout-bars">
+          
+          
+          
+          
+          
+        </div>
+
+      <article class="">
+
+        
+<div class="project row">
+  <div class="col-xs-12 col-md-10 col-lg-8 contains-images">
+
+      <div class="sm-gap">
+    <div data-react-class="projects/ProjectHeader" data-react-props="{&quot;metadata&quot;:{&quot;author&quot;:&quot;ALX Staff&quot;,&quot;weight&quot;:1,&quot;correction&quot;:{&quot;released&quot;:true,&quot;requires_manual_correction&quot;:false},&quot;level&quot;:&quot;Master&quot;,&quot;task_level_review_type&quot;:&quot;Your score will be updated once you launch the project review.&quot;},&quot;project&quot;:{&quot;completion&quot;:100.0,&quot;id&quot;:2040,&quot;index&quot;:0,&quot;isAccessible&quot;:true,&quot;isOptional&quot;:false,&quot;imagePath&quot;:&quot;/assets/pathway/001_color-bb105595db22648e67fe1bf13ccc170165764f9c481034cdfd49dbb416af34af.png&quot;,&quot;name&quot;:&quot;Git&quot;,&quot;score&quot;:{&quot;mandatory&quot;:65.0,&quot;optional&quot;:0.0},&quot;tasksCount&quot;:0},&quot;slackLink&quot;:null,&quot;tags&quot;:[{&quot;id&quot;:2,&quot;value&quot;:&quot;Git&quot;,&quot;author_id&quot;:null,&quot;created_at&quot;:&quot;2022-06-16T01:59:37.000Z&quot;,&quot;updated_at&quot;:&quot;2022-06-16T01:59:37.000Z&quot;},{&quot;id&quot;:3,&quot;value&quot;:&quot;Code versioning&quot;,&quot;author_id&quot;:null,&quot;created_at&quot;:&quot;2022-06-16T01:59:37.000Z&quot;,&quot;updated_at&quot;:&quot;2022-06-16T01:59:37.000Z&quot;},{&quot;id&quot;:4,&quot;value&quot;:&quot;Github&quot;,&quot;author_id&quot;:null,&quot;created_at&quot;:&quot;2022-06-16T01:59:38.000Z&quot;,&quot;updated_at&quot;:&quot;2022-06-16T01:59:38.000Z&quot;}],&quot;videoRoomLink&quot;:null}" data-react-cache-id="projects/ProjectHeader-0"></div>
+  </div>
+
+
+    
+
+
+    <div id="project_id" style="display: none" data-project-id="2040"></div>
+
+
+
+      
+
+        <div class="panel panel-default">
+    <div class="panel-heading">
+      <h3 class="panel-title">Concepts</h3>
+    </div>
+    <div class="panel-body">
+      <p>
+        <em>For this project, we expect you to look at these concepts:</em>
+      </p>
+
+      <ul>
+          <li>
+            <a href="/concepts/57">Git and Github cheat sheet - Everything in less than 30 seconds</a>
+          </li>
+          <li>
+            <a href="/concepts/100025">Introduction to Version Control</a>
+          </li>
+      </ul>
+    </div>
+  </div>
+
+
+      <div class="panel panel-default" id="project-description">
+  <div class="panel-body">
+    <h2>Resources</h2>
+
+<p><strong>Read or watch:</strong></p>
+
+<ul>
+<li><a href="/rltoken/meWFkcvAsC7K2xabMNXEUA" title="Resources to learn Git" target="_blank">Resources to learn Git</a> </li>
+<li><a href="/rltoken/Bp0cbUnFyUiNkvmQQfQMmg" title="How to install Git" target="_blank">How to install Git</a></li>
+<li><a href="/rltoken/L5uiDOPK_Hkovh9mlgwZRg" title="About READMEs" target="_blank">About READMEs</a></li>
+<li><a href="/rltoken/uqt4mZ7a7pUy4rvvglaMlA" title="How to write a Git commit message" target="_blank">How to write a Git commit message</a></li>
+<li><a href="/rltoken/Hh_TpMVV3eJ8YN6-UJLrIg" title="Git and GitHub for Beginners - video" target="_blank">Git and GitHub for Beginners - video</a></li>
+</ul>
+
+<p><strong>Resources for advanced learning</strong> (Optional resources for you to read if you are interested in learning more after you have completed this project):</p>
+
+<ul>
+<li><a href="/rltoken/erBvNnq3gJUEXs0P9JZEsA" title="Learning branching" target="_blank">Learning branching</a></li>
+<li><a href="/rltoken/Bw9fjOrVEi80FvxBj1IUHw" title="Effective pull requests and other good practices for teams using GitHub" target="_blank">Effective pull requests and other good practices for teams using GitHub</a></li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<p>At the end of this project, you are expected to be able to <a href="/rltoken/32i0f30bTveVuusVKgrv3A" title="explain to anyone" target="_blank">explain to anyone</a>, <strong>without the help of Google</strong>:</p>
+
+<h3>General</h3>
+
+<ul>
+<li>What is source code management</li>
+<li>What is Git</li>
+<li>What is GitHub</li>
+<li>What is the difference between Git and GitHub</li>
+<li>How to create a repository</li>
+<li>What is a README</li>
+<li>How to write good READMEs</li>
+<li>How to commit</li>
+<li>How to write helpful commit messages</li>
+<li>How to push code</li>
+<li>How to pull updates</li>
+<li>How to create a branch</li>
+<li>How to merge branches</li>
+<li>How to work as collaborators on a project</li>
+<li>Which files should and which files should not appear in your repo</li>
+</ul>
+
+<h2>Requirements</h2>
+
+<h3>General</h3>
+
+<p>You should have:
+- A <code>README.md</code> file at the root of the repository, containing a description of the repository
+- A <code>README.md</code> file, at the root of the folder of <em>this</em> project (i.e. <code>git</code>), describing what this project is about
+- <strong>Do not use GitHub&rsquo;s web UI</strong>, but the command line to perform the exercise (except for operations that can not possibly be done any other way than through the web UI). You won&rsquo;t be able to perform many of the task requirements on the web UI, and you should start getting used to the command line for simple tasks because many complex tasks can only be done via the command line.
+- Your answer files should only contain the command, and nothing else</p>
+
+<h2>More Info</h2>
+
+<h3>Install <code>git</code></h3>
+
+<p>If <code>git</code> is not already installed on your terminal:</p>
+
+<pre><code>$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install git
+</code></pre>
+
+<h3>Basic usage</h3>
+
+<p>At the end of this project you should be able to reproduce and understand these command lines:</p>
+
+<pre><code>$ git clone &lt;repo&gt;
+$ touch test
+$ git add test
+$ git commit -m &quot;Initial commit&quot;
+$ git push origin main
+</code></pre>
+
+  </div>
+</div>
+
+
+      
+
+        <div class="panel panel-default" id="project-quiz-questions-title">
+    <div class="panel-heading">
+      <h3 class="panel-title">
+        Quiz questions
+      </h3>
+    </div>
+
+    <div class="panel-body">
+
+        <div class="alert alert-info">
+          <strong>Great!</strong>
+          You've completed the quiz successfully! Keep going!
+          <span id="quiz_questions_collapse_toggle"></span>
+        </div>
+
+      <section class="quiz_questions_show_container">
+          <div class="quiz_question_item_container" data-role="quiz_question5124" data-position="2">
+            <div class=" clearfix" id="quiz_question-5124">
+
+    <h4 class="quiz_question">
+        
+        Question #0
+    </h4>
+
+    <!-- Quiz question Body -->
+    <p>What command can you use to see what changes have been staged, which haven&rsquo;t, and which files aren&rsquo;t being tracked by Git?</p>
+
+
+    <!-- Quiz question Answers -->
+        <ul class="quiz_question_answers" data-question-id="5124">
+                <li class="">
+
+  <input type="radio" name="5124" id="5124-1557524821357" value="1557524821357" data-quiz-answer-id="1557524821357" data-quiz-question-id="5124" disabled="disabled" checked="checked" />
+  <label for="5124-1557524821357"><p><code>git status</code></p>
+</label>
+</li>
+
+                <li class="">
+
+  <input type="radio" name="5124" id="5124-1557524815060" value="1557524815060" data-quiz-answer-id="1557524815060" data-quiz-question-id="5124" disabled="disabled" />
+  <label for="5124-1557524815060"><p><code>git init</code></p>
+</label>
+</li>
+
+                <li class="">
+
+  <input type="radio" name="5124" id="5124-1557524822657" value="1557524822657" data-quiz-answer-id="1557524822657" data-quiz-question-id="5124" disabled="disabled" />
+  <label for="5124-1557524822657"><p><code>git checkout</code></p>
+</label>
+</li>
+
+        </ul>
+
+    <!-- Quiz question Tips -->
+
+</div>
+
+          </div>
+          <div class="quiz_question_item_container" data-role="quiz_question5123" data-position="1">
+            <div class=" clearfix" id="quiz_question-5123">
+
+    <h4 class="quiz_question">
+        
+        Question #1
+    </h4>
+
+    <!-- Quiz question Body -->
+    <p>You have the following files in your project directory:</p>
+
+<pre><code>julien@ubuntu:/tmp/git_project$ ls
+0-test  0-test~ #0-test# file1  file2
+</code></pre>
+
+<p>You&rsquo;ve edited <code>0-test</code> and you want to add it to your GitHub repo. What is the correct command to add <strong>only</strong> <code>0-test</code>?</p>
+
+
+    <!-- Quiz question Answers -->
+        <ul class="quiz_question_answers" data-question-id="5123">
+                <li class="">
+
+  <input type="radio" name="5123" id="5123-1557524494321" value="1557524494321" data-quiz-answer-id="1557524494321" data-quiz-question-id="5123" disabled="disabled" />
+  <label for="5123-1557524494321"><p><code>git add -N 0-test</code></p>
+</label>
+</li>
+
+                <li class="">
+
+  <input type="radio" name="5123" id="5123-1557524492698" value="1557524492698" data-quiz-answer-id="1557524492698" data-quiz-question-id="5123" disabled="disabled" />
+  <label for="5123-1557524492698"><p><code>git add .</code></p>
+</label>
+</li>
+
+                <li class="">
+
+  <input type="radio" name="5123" id="5123-1557524496548" value="1557524496548" data-quiz-answer-id="1557524496548" data-quiz-question-id="5123" disabled="disabled" checked="checked" />
+  <label for="5123-1557524496548"><p><code>git add 0-test</code></p>
+</label>
+</li>
+
+        </ul>
+
+    <!-- Quiz question Tips -->
+        <div class="alert alert-info">
+            <h4>Tips:</h4>
+            <p>You should learn what each of these commands would actually do if you were to execute them!</p>
+
+        </div>
+
+</div>
+
+          </div>
+
+      </section>
+    </div>
+  </div>
+
+
+        
+          <h2 class="gap">Tasks</h2>
+
+    <div data-role="task18614" data-position="1" id="task-num-0">
+      <div class="panel panel-default task-card " id="task-18614">
+  <span id="user_id" data-id="442219"></span>
+
+  <div class="panel-heading panel-heading-actions">
+    <h3 class="panel-title">
+      0. Create and setup your Git and GitHub account
+    </h3>
+
+    <div>
+        <span class="label label-info">
+          mandatory
+        </span>
+    </div>
+  </div>
+
+  <div class="panel-body">
+    <span id="user_id" data-id="442219"></span>
+
+    <!-- Progress vs Score -->
+      <div class="task_progress_score_bar" data-task-id="18614" data-correction-id="16940473">
+        <div class="task_progress_bar" style="width: 100.0%">
+          <div class="task_score_bar" style="width: 65.0%">
+          </div>
+        </div>
+        <div class="task_progress_score_text">
+          Score: <span class="task_score_value">65.0%</span> (<span class="task_progress_value">Checks completed: 100.0%</span>)
+        </div>
+      </div>
+
+    <!-- Task Body -->
+    <h4>Step 0 - Create an account on GitHub</h4>
+
+<p>You will need a GitHub account for all your projects. You can create an account for free  <a href="/rltoken/TwVaSoJQyBBWAbVOn1ESwQ" title="here" target="_blank">here</a></p>
+
+<h4>Step 1 - Create a Personal Access Token on Github</h4>
+
+<p>To have access to your repositories and authenticate yourself, you need to create a Personal Access Token on Github.</p>
+
+<p>You can follow <a href="/rltoken/q7yxhwC_wXiHu-RY3sswBw" title="this tutorial" target="_blank">this tutorial</a> to create a token.</p>
+
+<p>Once it&rsquo;s created, you should have a token that looks like this:</p>
+
+<p><img src="https://s3.amazonaws.com/alx-intranet.hbtn.io/uploads/medias/2022/2/5324a3dea7703623ea16353796ee5dcc82514391.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230630%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20230630T000140Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=6198b36944bde216ec7d7ef6eb48d4f458b803faac1be9c6d25b8d01e7769d2d" alt="" loading='lazy' style="width: 500px" /></p>
+
+<h4>Step 2 - Update your profile on the Intranet</h4>
+
+<p>Update your Intranet profile by adding your Github username <a href="/rltoken/23CtStiQZZYR6_yp4FQNgw" title="here" target="_blank">here</a> </p>
+
+<p>If it&rsquo;s not done <strong>the Checker won&rsquo;t be able to correct your work</strong></p>
+
+<p><img src="https://s3.amazonaws.com/alx-intranet.hbtn.io/uploads/medias/2022/2/0d6755d000841c87ad2bf7e62f648b64e0f6abc1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230630%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20230630T000140Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=6e5f5c75b2fabd58fac752988c67c19a16efb0d519aa6befc7cb768eb5aebca8" alt="" loading='lazy' style="width: 400px" /></p>
+
+<h4>Step 3 - Create your first repository</h4>
+
+<p>Using the graphic interface on the <a href="/rltoken/TwVaSoJQyBBWAbVOn1ESwQ" title="github website" target="_blank">github website</a>, create your first repository.</p>
+
+<ul>
+<li>Name: Look at the bottom of the project to see the name of the repository</li>
+<li>Description: <code>This is my first repository as an ALX learner</code></li>
+<li>Public repo</li>
+<li>Ignore the options relating to <code>README</code>, <code>.gitignore</code>, or license</li>
+</ul>
+
+<p><img src="https://s3.amazonaws.com/alx-intranet.hbtn.io/uploads/medias/2022/2/129da22e07db4f6ccbd715687d18b5179359ba38.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230630%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20230630T000140Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=6cdae78e202e29ba639de7cd5d70e85ddd3b4ba82c4476230f09c5fe64b4aae4" alt="" loading='lazy' style="width: 400px" /></p>
+
+<h4>Step 4 - Open the sandbox / text editor</h4>
+
+<p>On the intranet, just under the task, click on the button <img src="https://s3.amazonaws.com/alx-intranet.hbtn.io/uploads/medias/2022/2/007c351c13148e0c4c04528c7aed7cea0982ebb1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230630%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20230630T000140Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=5087073f2a779dd96f1bd328949d2dcc7fb160350a7650afdbb5efb78ce3699f" alt="" loading='lazy' style="width: 100px" /> and <code>run</code> to start the machine.</p>
+
+<p>Once the container is started, click on <img src="https://s3.amazonaws.com/alx-intranet.hbtn.io/uploads/medias/2022/2/ff8ebf0b6ef71fd3e9d0f03bfd560b7483e45d91.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOUSBVO6H7D%2F20230630%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20230630T000140Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=9beb0a75322b5aa24a4f3ad95b8ea38feb7c33c6eaed2c5d5592b0932f82f8e2" alt="" loading='lazy' style="width: 100px" /> to open a shell where you can start work from.</p>
+
+<p><strong>Using a different text editor (eg: Visual studio code):</strong>
+Open the text editor and access the terminal in that text editor. 
+In <code>vs code</code> you can use the keyboard shortcut <code>CTRL + `</code>   to open the in built terminal.</p>
+
+<h4>Step 5 - Clone your repository</h4>
+
+<p>On the webterm of the sandbox or the terminal of your chosen text editor, do the following:</p>
+
+<ul>
+<li>Clone your repository</li>
+</ul>
+
+<pre><code>root@896cf839cf9a:/# git clone https://{YOUR_PERSONAL_TOKEN}@github.com/{YOUR_USERNAME}/{YOUR_REPO}.git                  
+Cloning into &#39;{YOUR_REPO}&#39;...
+warning: You appear to have cloned an empty repository.       
+</code></pre>
+
+<p><strong>Replace {YOUR_PERSONAL_TOKEN} with your token from step 1</strong></p>
+
+<p><strong>Replace {YOUR_USERNAME} with your username from step 0 and 1</strong></p>
+
+<p><strong>Replace {YOUR_REPO} with the name of the reposotiry at the bottom of the task</strong></p>
+
+<h4>Step 6 - Create the README.md and push the modifications</h4>
+
+<ul>
+<li>Navigate to this new directory. <a href="https://askubuntu.com/questions/232442/how-do-i-navigate-between-directories-in-terminal" title="Tips" target="_blank">Tips</a></li>
+</ul>
+
+<pre><code>root@896cf839cf9a:/# cd {YOUR_REPO}/
+root@896cf839cf9a:/{YOUR_REPO}#
+</code></pre>
+
+<p>-Create the file <code>README.md</code> with the content <code>My first readme</code>. <a href="https://forum.howtoforge.com/threads/echo-into-a-file.115/" title="Tips" target="_blank">Tips</a></p>
+
+<pre><code>root@896cf839cf9a:/{YOUR_REPO}# echo &#39;My first readme&#39; &gt; README.md                                                                 
+root@896cf839cf9a:/{YOUR_REPO}# cat README.md                                                                                      
+My first readme                                                                                                                       
+</code></pre>
+
+<ul>
+<li>Add this new file to git, commit the change with this message &ldquo;My first commit&rdquo; and push to the remote server / origin</li>
+</ul>
+
+<pre><code>root@896cf839cf9a:/{YOUR_REPO}# git add .
+root@896cf839cf9a:/{YOUR_REPO}# git commit -m &#39;My first commit&#39;
+[master (root-commit) 98eef93] My first commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+root@896cf839cf9a:/{YOUR_REPO}# git push                                                                                           
+Enumerating objects: 3, done.                                                                                                         
+Counting objects: 100% (3/3), done.                                                                                                   
+Writing objects: 100% (3/3), 212 bytes | 212.00 KiB/s, done.                                                                          
+Total 3 (delta 0), reused 0 (delta 0)                                                                                                 
+To https://github.com/{YOUR_USERNAME}/{YOUR_REPO}.git                                                                                       
+ * [new branch]      master -&gt; master              
+</code></pre>
+
+<p>Good job! </p>
+
+<p>You pushed your first file in your <strong>first repository</strong>.</p>
+
+<p>You can now check your repository on GitHub to see if everything is good.</p>
+
+  </div>
+
+  <div class="list-group">
+    <!-- Task URLs -->
+
+    <!-- Github information -->
+      <div class="list-group-item">
+        <p><strong>Repo:</strong></p>
+        <ul>
+          <li>GitHub repository: <code>alx_tools</code></li>
+            <li>File: <code>README.md</code></li>
+        </ul>
+      </div>
+
+    <!-- Self-paced manual review -->
+  </div>
+
+  <!-- Panel footer - Controls -->
+  <div class="panel-footer">
+      <div class="align-items-center d-flex justify-content-between">
+        
+<div>
+
+  <button class="student-task-done-by btn btn-default btn-sm" data-task-id="18614" data-batch-id="123" data-toggle="modal" data-target="#task-18614-users-done-modal">
+    Help
+  </button>
+  <div class="modal fade users-done-modal" id="task-18614-users-done-modal" data-task-id="18614" data-batch-id="123">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title">Learners who are done with "0. Create and setup your Git and GitHub account"</h4>
+        </div>
+        <div class="modal-body">
+            <div class="list-group">
+            </div>
+            <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
+            <div class="error"></div>
+        </div>
+        </div>
+    </div>
+</div>
+
+
+      <button class="btn btn-default btn-sm check-your-task-18614-modal-button" data-task-id="18614" data-toggle="modal" data-target="#task-test-correction-18614-correction-modal" id="task-num-0-check-code-btn" data-gtm-custom-event-name="task_checker_modal" data-gtm-custom-event-options='{&quot;taskId&quot;:18614}'>
+          Check your code
+      </button>
+      <div class="modal fade task_correction_modal student_modal" id="task-test-correction-18614-correction-modal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title">Correction of "0. Create and setup your Git and GitHub account"</h4>
+            </div>
+            <div class="modal-body">
+                <div class="actions">
+                    <center>
+                        <div class="alert alert-info hidden"></div>
+
+                        <button name="button" type="submit" class="btn btn-primary correction_request_test_send" data-task-id="18614" data-last-request-id="94310461">Start a new test</button>
+                        <button class="btn btn-default close-modal hidden" data-dismiss="modal" type="button">Close</button>
+
+                        <div class="spinner" style="display: none;">
+                            <div class="bounce1"></div>
+                            <div class="bounce2"></div>
+                            <div class="bounce3"></div>
+                        </div>
+                        <div class="error"></div>
+                        <div class="info"></div>
+                    </center>
+                </div>
+                <div class="result"></div>
+
+                <div class="help">
+    <button data-task-id="18614">
+        <i aria-hidden="true" class="fa fa-info-circle "></i>
+    </button>
+    <div class="help-container" data-task-id="18614">
+        <div class="check-line">
+            <div class="check-inline requirement success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Requirement success
+            </div>
+            <div class="check-inline requirement fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Requirement fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline code success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Code success
+            </div>
+            <div class="check-inline code fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Code fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline efficiency success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Efficiency success
+            </div>
+            <div class="check-inline efficiency fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Efficiency fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline answer success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Text answer success
+            </div>
+            <div class="check-inline answer fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Text answer fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline requirement fail offline">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Skipped - Previous check failed
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <button class="btn btn-default btn-sm" data-toggle="modal" data-target="#container-specs-modal" data-gtm-custom-event-name="task_sandbox_modal" data-gtm-custom-event-options="{&quot;taskId&quot;:18614}"><i aria-hidden="true" class="fa fa-terminal "></i><span>Get a sandbox</span></button>
+
+      <button class="btn btn-default btn-sm" data-task-id="18614" data-toggle="modal" data-target="#task-qa-review-18614-modal" data-gtm-custom-event-name="task_qa_review_modal" data-gtm-custom-event-options='{&quot;taskId&quot;:18614}'>
+        QA Review
+      </button>
+      <div class="modal fade task_get_qa_review" id="task-qa-review-18614-modal" data-correction-id="16940473" data-task-id="18614">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title">0. Create and setup your Git and GitHub account</h4>
+            </div>
+            <div class="modal-body">
+                <div class="spinner gap">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce3"></div>
+                </div>
+                <div class="review-container">
+                    <div class="review-corrector"></div>
+                    <div class="review-github well" style="display:none">
+                        <h5>Commit used:</h5>
+                        <ul>
+                            <li style="display:none"><strong>User:</strong> <code class="review-github-id"></code> <span class="review-github-name">---</span></li>
+                            <li style="display:none"><strong>URL:</strong> <a class="review-github-url" target="_blank">Click here</a></li>
+                            <li style="display:none"><strong>ID:</strong> <code class="review-github-commit_id">---</code></li>
+                            <li style="display:none"><strong>Author:</strong> <span class="review-github-committer_username">---</span></li>
+                            <li style="display:none"><strong>Subject:</strong> <em class="review-github-subject">---</em></li>
+                            <li style="display:none"><strong>Date:</strong> <span class="review-github-datetime">---</span></li>
+                        </ul>
+                    </div>
+                    <div class="review-percentage_down"></div>
+                    <ul class="review-checks list-group sm-gap"></ul>
+                    <div class="review-comment"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+        <div class="fs-4">
+            <strong class="text-success">
+              <span id="task-18614-score-info-score">1.3</span>/2
+            </strong>
+            <span class="text-muted">pts</span>
+        </div>
+      </div>
+
+
+  </div>
+</div>
+
+    </div>
+    <div data-role="task18613" data-position="2" id="task-num-1">
+      <div class="panel panel-default task-card " id="task-18613">
+  <span id="user_id" data-id="442219"></span>
+
+  <div class="panel-heading panel-heading-actions">
+    <h3 class="panel-title">
+      1. Repo-session
+    </h3>
+
+    <div>
+        <span class="label label-info">
+          mandatory
+        </span>
+    </div>
+  </div>
+
+  <div class="panel-body">
+    <span id="user_id" data-id="442219"></span>
+
+    <!-- Progress vs Score -->
+      <div class="task_progress_score_bar" data-task-id="18613" data-correction-id="16940473">
+        <div class="task_progress_bar" style="width: 100.0%">
+          <div class="task_score_bar" style="width: 65.0%">
+          </div>
+        </div>
+        <div class="task_progress_score_text">
+          Score: <span class="task_score_value">65.0%</span> (<span class="task_progress_value">Checks completed: 100.0%</span>)
+        </div>
+      </div>
+
+    <!-- Task Body -->
+    <p>Create a new directory called <code>git</code> in your repository. </p>
+
+<p>Make sure you include a non-empty <code>README.md</code> in this new directory.</p>
+
+  </div>
+
+  <div class="list-group">
+    <!-- Task URLs -->
+
+    <!-- Github information -->
+      <div class="list-group-item">
+        <p><strong>Repo:</strong></p>
+        <ul>
+          <li>GitHub repository: <code>alx_tools</code></li>
+        </ul>
+      </div>
+
+    <!-- Self-paced manual review -->
+  </div>
+
+  <!-- Panel footer - Controls -->
+  <div class="panel-footer">
+      <div class="align-items-center d-flex justify-content-between">
+        
+<div>
+
+  <button class="student-task-done-by btn btn-default btn-sm" data-task-id="18613" data-batch-id="123" data-toggle="modal" data-target="#task-18613-users-done-modal">
+    Help
+  </button>
+  <div class="modal fade users-done-modal" id="task-18613-users-done-modal" data-task-id="18613" data-batch-id="123">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title">Learners who are done with "1. Repo-session"</h4>
+        </div>
+        <div class="modal-body">
+            <div class="list-group">
+            </div>
+            <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
+            <div class="error"></div>
+        </div>
+        </div>
+    </div>
+</div>
+
+
+      <button class="btn btn-default btn-sm check-your-task-18613-modal-button" data-task-id="18613" data-toggle="modal" data-target="#task-test-correction-18613-correction-modal" id="task-num-1-check-code-btn" data-gtm-custom-event-name="task_checker_modal" data-gtm-custom-event-options='{&quot;taskId&quot;:18613}'>
+          Check your code
+      </button>
+      <div class="modal fade task_correction_modal student_modal" id="task-test-correction-18613-correction-modal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title">Correction of "1. Repo-session"</h4>
+            </div>
+            <div class="modal-body">
+                <div class="actions">
+                    <center>
+                        <div class="alert alert-info hidden"></div>
+
+                        <button name="button" type="submit" class="btn btn-primary correction_request_test_send" data-task-id="18613" data-last-request-id="94311152">Start a new test</button>
+                        <button class="btn btn-default close-modal hidden" data-dismiss="modal" type="button">Close</button>
+
+                        <div class="spinner" style="display: none;">
+                            <div class="bounce1"></div>
+                            <div class="bounce2"></div>
+                            <div class="bounce3"></div>
+                        </div>
+                        <div class="error"></div>
+                        <div class="info"></div>
+                    </center>
+                </div>
+                <div class="result"></div>
+
+                <div class="help">
+    <button data-task-id="18613">
+        <i aria-hidden="true" class="fa fa-info-circle "></i>
+    </button>
+    <div class="help-container" data-task-id="18613">
+        <div class="check-line">
+            <div class="check-inline requirement success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Requirement success
+            </div>
+            <div class="check-inline requirement fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Requirement fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline code success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Code success
+            </div>
+            <div class="check-inline code fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Code fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline efficiency success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Efficiency success
+            </div>
+            <div class="check-inline efficiency fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Efficiency fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline answer success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Text answer success
+            </div>
+            <div class="check-inline answer fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Text answer fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline requirement fail offline">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Skipped - Previous check failed
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <button class="btn btn-default btn-sm" data-toggle="modal" data-target="#container-specs-modal" data-gtm-custom-event-name="task_sandbox_modal" data-gtm-custom-event-options="{&quot;taskId&quot;:18613}"><i aria-hidden="true" class="fa fa-terminal "></i><span>Get a sandbox</span></button>
+
+      <button class="btn btn-default btn-sm" data-task-id="18613" data-toggle="modal" data-target="#task-qa-review-18613-modal" data-gtm-custom-event-name="task_qa_review_modal" data-gtm-custom-event-options='{&quot;taskId&quot;:18613}'>
+        QA Review
+      </button>
+      <div class="modal fade task_get_qa_review" id="task-qa-review-18613-modal" data-correction-id="16940473" data-task-id="18613">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title">1. Repo-session</h4>
+            </div>
+            <div class="modal-body">
+                <div class="spinner gap">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce3"></div>
+                </div>
+                <div class="review-container">
+                    <div class="review-corrector"></div>
+                    <div class="review-github well" style="display:none">
+                        <h5>Commit used:</h5>
+                        <ul>
+                            <li style="display:none"><strong>User:</strong> <code class="review-github-id"></code> <span class="review-github-name">---</span></li>
+                            <li style="display:none"><strong>URL:</strong> <a class="review-github-url" target="_blank">Click here</a></li>
+                            <li style="display:none"><strong>ID:</strong> <code class="review-github-commit_id">---</code></li>
+                            <li style="display:none"><strong>Author:</strong> <span class="review-github-committer_username">---</span></li>
+                            <li style="display:none"><strong>Subject:</strong> <em class="review-github-subject">---</em></li>
+                            <li style="display:none"><strong>Date:</strong> <span class="review-github-datetime">---</span></li>
+                        </ul>
+                    </div>
+                    <div class="review-percentage_down"></div>
+                    <ul class="review-checks list-group sm-gap"></ul>
+                    <div class="review-comment"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+        <div class="fs-4">
+            <strong class="text-success">
+              <span id="task-18613-score-info-score">3.25</span>/5
+            </strong>
+            <span class="text-muted">pts</span>
+        </div>
+      </div>
+
+
+  </div>
+</div>
+
+    </div>
+    <div data-role="task18607" data-position="3" id="task-num-2">
+      <div class="panel panel-default task-card " id="task-18607">
+  <span id="user_id" data-id="442219"></span>
+
+  <div class="panel-heading panel-heading-actions">
+    <h3 class="panel-title">
+      2. Coding fury road
+    </h3>
+
+    <div>
+        <span class="label label-info">
+          mandatory
+        </span>
+    </div>
+  </div>
+
+  <div class="panel-body">
+    <span id="user_id" data-id="442219"></span>
+
+    <!-- Progress vs Score -->
+      <div class="task_progress_score_bar" data-task-id="18607" data-correction-id="16940473">
+        <div class="task_progress_bar" style="width: 100.0%">
+          <div class="task_score_bar" style="width: 65.0%">
+          </div>
+        </div>
+        <div class="task_progress_score_text">
+          Score: <span class="task_score_value">65.0%</span> (<span class="task_progress_value">Checks completed: 100.0%</span>)
+        </div>
+      </div>
+
+    <!-- Task Body -->
+    <p>For the moment we have an empty project directory containing only a <code>README.md</code>. It&rsquo;s time to code!</p>
+
+<ul>
+<li>Create these directories at the root of your project: <code>html</code>, <code>css</code>, <code>js</code> </li>
+<li>Create these empty files:
+
+<ul>
+<li><code>home.html</code> in the <code>html</code> directory</li>
+<li><code>main.js</code> in the <code>js</code> directory</li>
+<li><code>style.css</code> in the <code>css</code> directory</li>
+</ul></li>
+<li>Create a file <code>alx.js</code> in the <code>js</code> directory with this one line inside: <code>console.log(&quot;ALX&quot;)</code></li>
+<li>Create a file <code>school.js</code> in the <code>js</code> with these two lines inside: <code>console.log(&quot;School&quot;)</code> </li>
+<li>Add all these new files to git</li>
+<li>Commit your changes (message: &ldquo;Starting to code today, so cool&rdquo;) and push to the remote server</li>
+</ul>
+
+  </div>
+
+  <div class="list-group">
+    <!-- Task URLs -->
+
+    <!-- Github information -->
+      <div class="list-group-item">
+        <p><strong>Repo:</strong></p>
+        <ul>
+          <li>GitHub repository: <code>alx_tools</code></li>
+            <li>Directory: <code>git</code></li>
+            <li>File: <code>html/home.html, js/main.js, css/style.css, js/alx.js, js/school.js</code></li>
+        </ul>
+      </div>
+
+    <!-- Self-paced manual review -->
+  </div>
+
+  <!-- Panel footer - Controls -->
+  <div class="panel-footer">
+      <div class="align-items-center d-flex justify-content-between">
+        
+<div>
+
+  <button class="student-task-done-by btn btn-default btn-sm" data-task-id="18607" data-batch-id="123" data-toggle="modal" data-target="#task-18607-users-done-modal">
+    Help
+  </button>
+  <div class="modal fade users-done-modal" id="task-18607-users-done-modal" data-task-id="18607" data-batch-id="123">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title">Learners who are done with "2. Coding fury road"</h4>
+        </div>
+        <div class="modal-body">
+            <div class="list-group">
+            </div>
+            <div class="spinner">
+                <div class="bounce1"></div>
+                <div class="bounce2"></div>
+                <div class="bounce3"></div>
+            </div>
+            <div class="error"></div>
+        </div>
+        </div>
+    </div>
+</div>
+
+
+      <button class="btn btn-default btn-sm check-your-task-18607-modal-button" data-task-id="18607" data-toggle="modal" data-target="#task-test-correction-18607-correction-modal" id="task-num-2-check-code-btn" data-gtm-custom-event-name="task_checker_modal" data-gtm-custom-event-options='{&quot;taskId&quot;:18607}'>
+          Check your code
+      </button>
+      <div class="modal fade task_correction_modal student_modal" id="task-test-correction-18607-correction-modal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title">Correction of "2. Coding fury road"</h4>
+            </div>
+            <div class="modal-body">
+                <div class="actions">
+                    <center>
+                        <div class="alert alert-info hidden"></div>
+
+                        <button name="button" type="submit" class="btn btn-primary correction_request_test_send" data-task-id="18607" data-last-request-id="94312541">Start a new test</button>
+                        <button class="btn btn-default close-modal hidden" data-dismiss="modal" type="button">Close</button>
+
+                        <div class="spinner" style="display: none;">
+                            <div class="bounce1"></div>
+                            <div class="bounce2"></div>
+                            <div class="bounce3"></div>
+                        </div>
+                        <div class="error"></div>
+                        <div class="info"></div>
+                    </center>
+                </div>
+                <div class="result"></div>
+
+                <div class="help">
+    <button data-task-id="18607">
+        <i aria-hidden="true" class="fa fa-info-circle "></i>
+    </button>
+    <div class="help-container" data-task-id="18607">
+        <div class="check-line">
+            <div class="check-inline requirement success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Requirement success
+            </div>
+            <div class="check-inline requirement fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Requirement fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline code success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Code success
+            </div>
+            <div class="check-inline code fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Code fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline efficiency success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Efficiency success
+            </div>
+            <div class="check-inline efficiency fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Efficiency fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline answer success">
+                <i aria-hidden="true" class="fa fa-check-circle "></i>
+                Text answer success
+            </div>
+            <div class="check-inline answer fail">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Text answer fail
+            </div>
+        </div>
+        <div class="check-line">
+            <div class="check-inline requirement fail offline">
+                <i aria-hidden="true" class="fa fa-times-circle "></i>
+                Skipped - Previous check failed
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <button class="btn btn-default btn-sm" data-toggle="modal" data-target="#container-specs-modal" data-gtm-custom-event-name="task_sandbox_modal" data-gtm-custom-event-options="{&quot;taskId&quot;:18607}"><i aria-hidden="true" class="fa fa-terminal "></i><span>Get a sandbox</span></button>
+
+      <button class="btn btn-default btn-sm" data-task-id="18607" data-toggle="modal" data-target="#task-qa-review-18607-modal" data-gtm-custom-event-name="task_qa_review_modal" data-gtm-custom-event-options='{&quot;taskId&quot;:18607}'>
+        QA Review
+      </button>
+      <div class="modal fade task_get_qa_review" id="task-qa-review-18607-modal" data-correction-id="16940473" data-task-id="18607">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title">2. Coding fury road</h4>
+            </div>
+            <div class="modal-body">
+                <div class="spinner gap">
+                    <div class="bounce1"></div>
+                    <div class="bounce2"></div>
+                    <div class="bounce3"></div>
+                </div>
+                <div class="review-container">
+                    <div class="review-corrector"></div>
+                    <div class="review-github well" style="display:none">
+                        <h5>Commit used:</h5>
+                        <ul>
+                            <li style="display:none"><strong>User:</strong> <code class="review-github-id"></code> <span class="review-github-name">---</span></li>
+                            <li style="display:none"><strong>URL:</strong> <a class="review-github-url" target="_blank">Click here</a></li>
+                            <li style="display:none"><strong>ID:</strong> <code class="review-github-commit_id">---</code></li>
+                            <li style="display:none"><strong>Author:</strong> <span class="review-github-committer_username">---</span></li>
+                            <li style="display:none"><strong>Subject:</strong> <em class="review-github-subject">---</em></li>
+                            <li style="display:none"><strong>Date:</strong> <span class="review-github-datetime">---</span></li>
+                        </ul>
+                    </div>
+                    <div class="review-percentage_down"></div>
+                    <ul class="review-checks list-group sm-gap"></ul>
+                    <div class="review-comment"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+
+
+        <div class="fs-4">
+            <strong class="text-success">
+              <span id="task-18607-score-info-score">3.25</span>/5
+            </strong>
+            <span class="text-muted">pts</span>
+        </div>
+      </div>
+
+
+  </div>
+</div>
+
+    </div>
+
+
+
+          <div class="gap">
+  <div data-react-class="projects/ProjectReview" data-react-props="{&quot;correction&quot;:{&quot;statusURI&quot;:&quot;/corrections/16940473/status_self_paced.json&quot;,&quot;startReviewURI&quot;:&quot;/corrections/16940473/start_auto_review_self_paced.json&quot;},&quot;csrfToken&quot;:&quot;q6AVhXt0wXSNG9r-HA76Nl5XfQc50BscKhqv30T3RAzBKnKYRzG7INsfsmgp_OUoHYofK9eBeZPiacDNe8Q8oA&quot;,&quot;nextProject&quot;:{&quot;details&quot;:{&quot;curriculum_completed&quot;:false,&quot;message&quot;:&quot;The next project will be available on Saturday, Jul 1st.&quot;,&quot;uri&quot;:null},&quot;fetchURI&quot;:&quot;/projects/2040/next&quot;},&quot;pollingInterval&quot;:10000,&quot;progress&quot;:{&quot;auto_review&quot;:{&quot;can_execute&quot;:false,&quot;completion&quot;:{&quot;count&quot;:3,&quot;is_completed&quot;:true,&quot;percentage&quot;:100.0},&quot;inability_to_execute_reason&quot;:&quot;done&quot;},&quot;tasks&quot;:[{&quot;id&quot;:18614,&quot;progress_score&quot;:{&quot;progress&quot;:1.0,&quot;score&quot;:0.65},&quot;score_info&quot;:{&quot;passed&quot;:true,&quot;points&quot;:2,&quot;score&quot;:1.3}},{&quot;id&quot;:18613,&quot;progress_score&quot;:{&quot;progress&quot;:1.0,&quot;score&quot;:0.65},&quot;score_info&quot;:{&quot;passed&quot;:true,&quot;points&quot;:5,&quot;score&quot;:3.25}},{&quot;id&quot;:18607,&quot;progress_score&quot;:{&quot;progress&quot;:1.0,&quot;score&quot;:0.65},&quot;score_info&quot;:{&quot;passed&quot;:true,&quot;points&quot;:5,&quot;score&quot;:3.25}}],&quot;summary&quot;:{&quot;completion&quot;:100.0,&quot;score&quot;:{&quot;mandatory&quot;:65.0,&quot;optional&quot;:null}},&quot;can_skip&quot;:false,&quot;can_start_peer_review&quot;:false},&quot;peerReview&quot;:null,&quot;project&quot;:{&quot;completion&quot;:100.0,&quot;id&quot;:2040,&quot;index&quot;:0,&quot;isAccessible&quot;:true,&quot;isOptional&quot;:false,&quot;imagePath&quot;:&quot;/assets/pathway/001_color-bb105595db22648e67fe1bf13ccc170165764f9c481034cdfd49dbb416af34af.png&quot;,&quot;name&quot;:&quot;Git&quot;,&quot;score&quot;:{&quot;mandatory&quot;:65.0,&quot;optional&quot;:0.0},&quot;tasksCount&quot;:0},&quot;skipURI&quot;:&quot;/corrections/16940473/skip&quot;,&quot;taskLevelReviewTypeHumanized&quot;:&quot;Your score will be updated once you launch the project review.&quot;}" data-react-cache-id="projects/ProjectReview-0"></div>
+</div>
+
+
+
+          <div class="modal fade" id="container-specs-modal"><div class="modal-dialog modal-lg"><div class="modal-content"><div class="modal-header"><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button><h4 class="modal-title">Recommended Sandbox</h4></div><div class="modal-body"><div data-react-class="user_containers/ContainerSpecs" data-react-props="{&quot;containerModelName&quot;:&quot;Sandbox&quot;,&quot;containerSpecs&quot;:[{&quot;description&quot;:&quot;\u003cp\u003eBasic Ubuntu 20.04, with vim, emacs, curl, wget and all needed for Foundations\u003c/p\u003e\n&quot;,&quot;id&quot;:39,&quot;name&quot;:&quot;Ubuntu 20.04&quot;,&quot;online&quot;:true,&quot;container&quot;:{&quot;container_id&quot;:&quot;b47a327226fc9538374ed32702710e5cba9ee0facacda036fb99686a354d6a3b&quot;,&quot;id&quot;:483453,&quot;restart_uri&quot;:&quot;/user_containers/483453/restart.json&quot;,&quot;status&quot;:&quot;running&quot;,&quot;uri&quot;:&quot;/user_containers/483453.json&quot;,&quot;wake_uri&quot;:&quot;/user_containers/483453/wake.json&quot;,&quot;webterm_uri&quot;:&quot;/user_containers/483453/webterm&quot;,&quot;host&quot;:&quot;b47a327226fc.779ac6e1.alx-cod.online&quot;,&quot;password&quot;:&quot;89f377cdb3f8e2b5839c&quot;,&quot;ports&quot;:{&quot;4000&quot;:34287,&quot;443&quot;:34290,&quot;5000&quot;:34286,&quot;22&quot;:34292,&quot;3000&quot;:34289,&quot;3306&quot;:34288,&quot;5001&quot;:34285,&quot;80&quot;:34291,&quot;8000&quot;:34284,&quot;8080&quot;:34283}}}],&quot;containersLimit&quot;:2,&quot;csrfToken&quot;:&quot;35t263TFUQc8elTTwixYCyP-8tBPTDP6ncCTRFxNBb-1ERH2SIArU2p-PEX33kcVYCOQ_KEdUXVVs_xWY359Ew&quot;,&quot;startStatusURI&quot;:&quot;/user_containers/start_status.json&quot;,&quot;startURI&quot;:&quot;/user_containers/start.json&quot;}" data-react-cache-id="user_containers/ContainerSpecs-0"></div></div></div></div></div>
+
+        <div>
+          <a data-toggle="tooltip" title="A tweet a day keeps the @julienbarbier42 far away" href="/projects/100069">Previous project</a>
+        </div>
+  </div>
+</div>
+
+
+      </article>
+
+      <div class="copyright">Copyright © 2023 ALX, All rights reserved.</div>
+
+    </main>
+
+
+
+        <div class="modal fade" id="markdownGuideModal" tabindex="-1" role="dialog" aria-labelledby="markdownGuideModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-md">
+    <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+          <h4 class="modal-title">Markdown Guide</h4>
+        </div>
+        <div class="modal-body">
+            <h4>Emphasis</h4>
+<pre>**<strong>bold</strong>**
+*<em>italics</em>*
+~~<strike>strikethrough</strike>~~</pre>
+<h4>Headers</h4>
+<pre># Big header
+## Medium header
+### Small header
+#### Tiny header</pre>
+<h4>Lists</h4>
+<pre>* Generic list item
+* Generic list item
+* Generic list item
+
+1. Numbered list item
+2. Numbered list item
+3. Numbered list item</pre>
+<h4>Links</h4>
+<pre>[Text to display](http://www.example.com)</pre>
+<h4>Quotes</h4>
+<pre>> This is a quote.
+> It can span multiple lines!</pre>
+<h4>Images</h4>
+<p>CSS style available: <code>width, height, opacity</code></p>
+<pre>![](http://www.example.com/image.jpg)
+![](http://www.example.com/image.jpg | width: 200px)
+![](http://www.example.com/image.jpg | height: 124px | width: 80px | opacity: 0.6)
+</pre>
+<h4>Tables</h4>
+<pre>| Column 1 | Column 2 | Column 3 |
+| -------- | -------- | -------- |
+| John     | Doe      | Male     |
+| Mary     | Smith    | Female   |
+
+<em>Or without aligning the columns...</em>
+
+| Column 1 | Column 2 | Column 3 |
+| -------- | -------- | -------- |
+| John | Doe | Male |
+| Mary | Smith | Female |
+</pre>
+<h4>Displaying code</h4>
+<pre>`var example = "hello!";`
+
+<em>Or spanning multiple lines...</em>
+
+```
+var example = "hello!";
+alert(example);
+```</pre>
+        </div>
+    </div>
+  </div>
+</div>
+
+
+  </body>
+</html>
